@@ -26,3 +26,8 @@ Depois, abra no navegador o endereço local mostrado no terminal, acrescentando 
 http://localhost:5173/raytracing/intersecoes
 
 O componente está registrado no tema em index.js e é usado na página intersecoes.md. Para encerrar o servidor, pressione Ctrl+C no terminal.
+
+## 2026-11-12 - 19:49
+
+Questionário de testes:  
+<https://docs.google.com/forms/d/1LktwsjbC3PRoZoIOdRKJ7K1LI54wnaCwgC4oWLp-92M/edit?ts=6af4dc25>  
