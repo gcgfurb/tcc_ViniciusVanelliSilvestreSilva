@@ -1,0 +1,430 @@
+[gd_scene format=3 uid="uid://dqfq5k2ncfxic"]
+
+[ext_resource type="Script" uid="uid://d4kwrq4r2o5q5" path="res://properties/root_form.gd" id="1_0k82w"]
+[ext_resource type="Script" uid="uid://rf2wrssmhkmc" path="res://properties/section.gd" id="3_mnwxo"]
+[ext_resource type="Script" path="res://properties/controls/props_check_box.gd" id="check_box"]
+[ext_resource type="Script" path="res://properties/controls/props_option_button.gd" id="props_option_button"]
+[ext_resource type="Script" path="res://properties/controls/props_spin_box.gd" id="props_spin_box"]
+[ext_resource type="Script" path="res://properties/row.gd" id="row"]
+
+[node name="RootPanel" type="VBoxContainer" unique_id=680120217]
+script = ExtResource("1_0k82w")
+
+[node name="Rasterization" type="PanelContainer" parent="." unique_id=876232926]
+layout_mode = 2
+theme_type_variation = &"Section"
+script = ExtResource("3_mnwxo")
+
+[node name="Stack" type="VBoxContainer" parent="Rasterization" unique_id=453851256]
+layout_mode = 2
+
+[node name="Header" type="Button" parent="Rasterization/Stack" unique_id=1236911272]
+layout_mode = 2
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_type_variation = &"SectionHeader"
+toggle_mode = true
+button_pressed = true
+text = "RASTERIZATION"
+flat = true
+alignment = 0
+
+[node name="Body" type="VBoxContainer" parent="Rasterization/Stack" unique_id=522983514]
+layout_mode = 2
+
+[node name="Rows" type="VBoxContainer" parent="Rasterization/Stack/Body" unique_id=202490591]
+layout_mode = 2
+theme_type_variation = &"Rows"
+theme_type_variation = &"Rows"
+
+[node name="BackfaceCullRow" type="Container" parent="Rasterization/Stack/Body/Rows" unique_id=1659721193]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="BackfaceCullLabel" type="Label" parent="Rasterization/Stack/Body/Rows/BackfaceCullRow" unique_id=794107963]
+layout_mode = 2
+text = "backface cull"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="BackfaceCull" type="CheckBox" parent="Rasterization/Stack/Body/Rows/BackfaceCullRow" unique_id=1515061420]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("check_box")
+
+[node name="PerspectiveCorrectRow" type="Container" parent="Rasterization/Stack/Body/Rows" unique_id=1179016652]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="PerspectiveCorrectLabel" type="Label" parent="Rasterization/Stack/Body/Rows/PerspectiveCorrectRow" unique_id=1733759051]
+layout_mode = 2
+text = "perspective correct"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="PerspectiveCorrect" type="CheckBox" parent="Rasterization/Stack/Body/Rows/PerspectiveCorrectRow" unique_id=1571066105]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("check_box")
+
+[node name="DepthTestRow" type="Container" parent="Rasterization/Stack/Body/Rows" unique_id=448361058]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="DepthTestLabel" type="Label" parent="Rasterization/Stack/Body/Rows/DepthTestRow" unique_id=202183299]
+layout_mode = 2
+text = "depth test"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="DepthTest" type="CheckBox" parent="Rasterization/Stack/Body/Rows/DepthTestRow" unique_id=810821890]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("check_box")
+
+[node name="RayTracing" type="PanelContainer" parent="." unique_id=214985006]
+layout_mode = 2
+theme_type_variation = &"Section"
+script = ExtResource("3_mnwxo")
+
+[node name="Stack" type="VBoxContainer" parent="RayTracing" unique_id=19070952]
+layout_mode = 2
+
+[node name="Header" type="Button" parent="RayTracing/Stack" unique_id=708896021]
+layout_mode = 2
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_type_variation = &"SectionHeader"
+toggle_mode = true
+button_pressed = true
+text = "RAY TRACING"
+flat = true
+alignment = 0
+
+[node name="Body" type="VBoxContainer" parent="RayTracing/Stack" unique_id=771260179]
+layout_mode = 2
+
+[node name="Rows" type="VBoxContainer" parent="RayTracing/Stack/Body" unique_id=1753057836]
+layout_mode = 2
+theme_type_variation = &"Rows"
+theme_type_variation = &"Rows"
+
+[node name="MaxDepthRow" type="Container" parent="RayTracing/Stack/Body/Rows" unique_id=385507801]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="MaxDepthLabel" type="Label" parent="RayTracing/Stack/Body/Rows/MaxDepthRow" unique_id=1960398386]
+layout_mode = 2
+text = "max depth"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="MaxDepth" type="SpinBox" parent="RayTracing/Stack/Body/Rows/MaxDepthRow" unique_id=1665367132]
+unique_name_in_owner = true
+layout_mode = 2
+max_value = 16.0
+rounded = true
+script = ExtResource("props_spin_box")
+
+[node name="ShadowsRow" type="Container" parent="RayTracing/Stack/Body/Rows" unique_id=679842476]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="ShadowsLabel" type="Label" parent="RayTracing/Stack/Body/Rows/ShadowsRow" unique_id=48596687]
+layout_mode = 2
+text = "shadows"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Shadows" type="CheckBox" parent="RayTracing/Stack/Body/Rows/ShadowsRow" unique_id=954508422]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("check_box")
+
+[node name="ReflectionsRow" type="Container" parent="RayTracing/Stack/Body/Rows" unique_id=287485817]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="ReflectionsLabel" type="Label" parent="RayTracing/Stack/Body/Rows/ReflectionsRow" unique_id=224104864]
+layout_mode = 2
+text = "reflections"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Reflections" type="CheckBox" parent="RayTracing/Stack/Body/Rows/ReflectionsRow" unique_id=736052469]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("check_box")
+
+[node name="RefractionsRow" type="Container" parent="RayTracing/Stack/Body/Rows" unique_id=890286908]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="RefractionsLabel" type="Label" parent="RayTracing/Stack/Body/Rows/RefractionsRow" unique_id=1124725134]
+layout_mode = 2
+text = "refractions"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Refractions" type="CheckBox" parent="RayTracing/Stack/Body/Rows/RefractionsRow" unique_id=859787103]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("check_box")
+
+[node name="AccelerationRow" type="Container" parent="RayTracing/Stack/Body/Rows" unique_id=1552951122]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="AccelerationLabel" type="Label" parent="RayTracing/Stack/Body/Rows/AccelerationRow" unique_id=958651471]
+layout_mode = 2
+text = "acceleration"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Acceleration" type="OptionButton" parent="RayTracing/Stack/Body/Rows/AccelerationRow" unique_id=861835382]
+unique_name_in_owner = true
+layout_mode = 2
+selected = 0
+item_count = 3
+popup/item_0/text = "brute_force"
+popup/item_0/id = 0
+popup/item_1/text = "bvh_median"
+popup/item_1/id = 1
+popup/item_2/text = "bvh_sah"
+popup/item_2/id = 2
+script = ExtResource("props_option_button")
+
+[node name="TransformOptions" type="PanelContainer" parent="." unique_id=1707858146]
+layout_mode = 2
+theme_type_variation = &"Section"
+script = ExtResource("3_mnwxo")
+
+[node name="Stack" type="VBoxContainer" parent="TransformOptions" unique_id=903861429]
+layout_mode = 2
+
+[node name="Header" type="Button" parent="TransformOptions/Stack" unique_id=1759437686]
+layout_mode = 2
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_type_variation = &"SectionHeader"
+toggle_mode = true
+button_pressed = true
+text = "TRANSFORM"
+flat = true
+alignment = 0
+
+[node name="Body" type="VBoxContainer" parent="TransformOptions/Stack" unique_id=1308540821]
+layout_mode = 2
+
+[node name="Rows" type="VBoxContainer" parent="TransformOptions/Stack/Body" unique_id=83288115]
+layout_mode = 2
+theme_type_variation = &"Rows"
+theme_type_variation = &"Rows"
+
+[node name="TransformMethodRow" type="Container" parent="TransformOptions/Stack/Body/Rows" unique_id=171671148]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="TransformMethodLabel" type="Label" parent="TransformOptions/Stack/Body/Rows/TransformMethodRow" unique_id=496219902]
+layout_mode = 2
+text = "method"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="TransformMethod" type="OptionButton" parent="TransformOptions/Stack/Body/Rows/TransformMethodRow" unique_id=1358232795]
+unique_name_in_owner = true
+layout_mode = 2
+selected = 0
+item_count = 1
+popup/item_0/text = "stepwise"
+popup/item_0/id = 0
+script = ExtResource("props_option_button")
+
+[node name="Shading" type="PanelContainer" parent="." unique_id=917561160]
+layout_mode = 2
+theme_type_variation = &"Section"
+script = ExtResource("3_mnwxo")
+
+[node name="Stack" type="VBoxContainer" parent="Shading" unique_id=1001133176]
+layout_mode = 2
+
+[node name="Header" type="Button" parent="Shading/Stack" unique_id=575565975]
+layout_mode = 2
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_type_variation = &"SectionHeader"
+toggle_mode = true
+button_pressed = true
+text = "SHADING"
+flat = true
+alignment = 0
+
+[node name="Body" type="VBoxContainer" parent="Shading/Stack" unique_id=1382135917]
+layout_mode = 2
+
+[node name="Rows" type="VBoxContainer" parent="Shading/Stack/Body" unique_id=1255218003]
+layout_mode = 2
+theme_type_variation = &"Rows"
+theme_type_variation = &"Rows"
+
+[node name="ReflectanceModelRow" type="Container" parent="Shading/Stack/Body/Rows" unique_id=1882179189]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="ReflectanceModelLabel" type="Label" parent="Shading/Stack/Body/Rows/ReflectanceModelRow" unique_id=1764027092]
+layout_mode = 2
+text = "reflectance"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="ReflectanceModel" type="OptionButton" parent="Shading/Stack/Body/Rows/ReflectanceModelRow" unique_id=683391924]
+unique_name_in_owner = true
+layout_mode = 2
+selected = 0
+item_count = 1
+popup/item_0/text = "blinn_phong"
+popup/item_0/id = 0
+script = ExtResource("props_option_button")
+
+[node name="TextureFilterRow" type="Container" parent="Shading/Stack/Body/Rows" unique_id=1291972605]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="TextureFilterLabel" type="Label" parent="Shading/Stack/Body/Rows/TextureFilterRow" unique_id=2051920277]
+layout_mode = 2
+text = "texture filter"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="TextureFilter" type="OptionButton" parent="Shading/Stack/Body/Rows/TextureFilterRow" unique_id=809517507]
+unique_name_in_owner = true
+layout_mode = 2
+selected = 0
+item_count = 4
+popup/item_0/text = "nearest"
+popup/item_0/id = 0
+popup/item_1/text = "bilinear"
+popup/item_1/id = 1
+popup/item_2/text = "mipmap_bilinear"
+popup/item_2/id = 2
+popup/item_3/text = "trilinear"
+popup/item_3/id = 3
+script = ExtResource("props_option_button")
+
+[node name="Output" type="PanelContainer" parent="." unique_id=1771626691]
+layout_mode = 2
+theme_type_variation = &"Section"
+script = ExtResource("3_mnwxo")
+
+[node name="Stack" type="VBoxContainer" parent="Output" unique_id=418773951]
+layout_mode = 2
+
+[node name="Header" type="Button" parent="Output/Stack" unique_id=1774016245]
+layout_mode = 2
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_type_variation = &"SectionHeader"
+toggle_mode = true
+text = "OUTPUT"
+flat = true
+alignment = 0
+
+[node name="Body" type="VBoxContainer" parent="Output/Stack" unique_id=220415410]
+layout_mode = 2
+
+[node name="Rows" type="VBoxContainer" parent="Output/Stack/Body" unique_id=1447266303]
+layout_mode = 2
+theme_type_variation = &"Rows"
+theme_type_variation = &"Rows"
+
+[node name="WidthRow" type="Container" parent="Output/Stack/Body/Rows" unique_id=768476523]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="WidthLabel" type="Label" parent="Output/Stack/Body/Rows/WidthRow" unique_id=1161901458]
+layout_mode = 2
+text = "width"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Width" type="SpinBox" parent="Output/Stack/Body/Rows/WidthRow" unique_id=191838806]
+unique_name_in_owner = true
+layout_mode = 2
+min_value = 1.0
+max_value = 4096.0
+value = 1.0
+rounded = true
+script = ExtResource("props_spin_box")
+
+[node name="HeightRow" type="Container" parent="Output/Stack/Body/Rows" unique_id=781007278]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="HeightLabel" type="Label" parent="Output/Stack/Body/Rows/HeightRow" unique_id=1178787515]
+layout_mode = 2
+text = "height"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Height" type="SpinBox" parent="Output/Stack/Body/Rows/HeightRow" unique_id=570506534]
+unique_name_in_owner = true
+layout_mode = 2
+min_value = 1.0
+max_value = 4096.0
+value = 1.0
+rounded = true
+script = ExtResource("props_spin_box")
+
+[node name="ExposureRow" type="Container" parent="Output/Stack/Body/Rows" unique_id=1082836488]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="ExposureLabel" type="Label" parent="Output/Stack/Body/Rows/ExposureRow" unique_id=596102467]
+layout_mode = 2
+text = "exposure"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Exposure" type="SpinBox" parent="Output/Stack/Body/Rows/ExposureRow" unique_id=851464611]
+unique_name_in_owner = true
+layout_mode = 2
+step = 0.1
+allow_greater = true
+allow_lesser = true
+script = ExtResource("props_spin_box")
+
+[node name="TonemapRow" type="Container" parent="Output/Stack/Body/Rows" unique_id=220990323]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("row")
+
+[node name="TonemapLabel" type="Label" parent="Output/Stack/Body/Rows/TonemapRow" unique_id=2092387296]
+layout_mode = 2
+text = "tonemap"
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="Tonemap" type="OptionButton" parent="Output/Stack/Body/Rows/TonemapRow" unique_id=1118778475]
+unique_name_in_owner = true
+layout_mode = 2
+selected = 0
+item_count = 2
+popup/item_0/text = "none"
+popup/item_0/id = 0
+popup/item_1/text = "reinhard"
+popup/item_1/id = 1
+script = ExtResource("props_option_button")
